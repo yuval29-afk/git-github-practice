@@ -24,3 +24,6 @@ This repository documents my progress in learning version control.
 - Learn collaborative development.
 - Build professional projects.
 - Become placement-ready.
+
+## Profile Feature
+This section was developed on a separate branch.
