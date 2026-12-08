@@ -18,3 +18,9 @@ This repository documents my progress in learning version control.
 - Configured Git identity
 - Created my first GitHub repository
 - Cloned the repository locally
+
+## My Goals
+- Become comfortable with Git.
+- Learn collaborative development.
+- Build professional projects.
+- Become placement-ready.
